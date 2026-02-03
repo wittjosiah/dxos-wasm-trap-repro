@@ -1,0 +1,6 @@
+projects:
+  - '.'
+
+vcs:
+  manager: git
+  defaultBranch: main

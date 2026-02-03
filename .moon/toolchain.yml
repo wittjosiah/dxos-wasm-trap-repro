@@ -1,0 +1,7 @@
+# https://moonrepo.dev/docs/config/toolchain#node
+node:
+  # This setting causes a wasm trap when using @dxos/client
+  # Remove or comment out to fix the issue
+  packageManager: pnpm
+
+  version: 22.11.0
